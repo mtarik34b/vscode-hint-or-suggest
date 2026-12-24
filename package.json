@@ -1,0 +1,16 @@
+{
+	"name": "hint-or-suggest",
+	"displayName": "Hint or Suggest",
+	"description": "Shows parameter hints inside a call, suggestions elsewhere",
+	"version": "1.0.0",
+	"publisher": "mtarik34b",
+	"license": "MIT",
+	"repository": { "type": "git", "url": "https://github.com/mtarik34b/vscode-hint-or-suggest.git" },
+	"engines": { "vscode": "^1.75.0" },
+	"main": "./extension.js",
+	"contributes": {
+		"commands": [
+			{ "command": "hintOrSuggest.trigger", "title": "Hint or Suggest: Trigger" }
+		]
+	}
+}
